@@ -17,7 +17,11 @@ An engaging multiplayer network game developed in Python, designed for simplicit
 - **Comprehensive Testing**: Full suite of unit tests to ensure reliability.
 - **Extensive Documentation**: Complete guides and documentation for developers.
 
-## Tech Stack
+## How It Works
+
+The project is a simple multiplayer network game developed in Python. It includes a server and client, with support for real-time communication using WebSockets and JSON data interchange. The codebase follows a clean MVC architecture, making it easy to extend. Comprehensive testing is provided using the Pytest framework. The project is designed for simplicity and scalability, ensuring seamless connectivity and thrilling gameplay.
+
+## Technology Stack
 
 | Technology | Purpose                                  |
 |------------|------------------------------------------|
@@ -25,6 +29,35 @@ An engaging multiplayer network game developed in Python, designed for simplicit
 | WebSockets | Real-time communication between clients  |
 | JSON       | Data interchange format                  |
 | Pytest     | Testing framework for unit tests         |
+
+## Requirements
+
+- **Python 3.8+**: Ensure you have the latest version of Python installed.
+- **pip**: Python package installer should be available.
+
+## Installation
+
+Clone the repository and navigate into it:
+
+```bash
+git clone https://github.com/PartORG/network-multiplayer-game-simple-py.git
+cd network-multiplayer-game-simple-py
+```
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Configuration
+
+Ensure you set up your environment variables as required:
+
+```bash
+export GAME_SERVER_HOST='localhost'
+export GAME_SERVER_PORT='8000'
+```
 
 ## Quick Start
 
@@ -95,21 +128,9 @@ network-multiplayer-game-simple-py/
 └── LICENSE            # License information
 ```
 
-## API Reference
+## Development
 
-### `server.py`
-
-- **`start_server(host, port)`**: Initializes the game server.
-- **`handle_connection(client_socket)`**: Manages incoming client connections.
-
-### `client.py`
-
-- **`connect_to_server(host, port)`**: Establishes connection to the game server.
-- **`send_move(move_data)`**: Transmits player move to the server.
-
-## Contributing
-
-We welcome contributions! Please follow these steps to ensure smooth collaboration:
+The project follows a clean MVC architecture, making it easy to extend. Contributions are welcome! Please follow these steps to ensure smooth collaboration:
 
 1. Fork the repository.
 2. Create a new branch: `git checkout -b feature/YourFeature`.
@@ -118,6 +139,19 @@ We welcome contributions! Please follow these steps to ensure smooth collaborati
 5. Submit a pull request.
 
 Please adhere to the coding standards used in the project.
+
+## Testing
+
+The project includes a comprehensive suite of unit tests using Pytest. To run the tests, execute:
+
+```bash
+pytest tests/
+```
+
+## Limitations
+
+- The game is designed for simplicity and scalability but may not support complex multiplayer scenarios.
+- Real-time communication relies on WebSockets, which may have limitations in certain network environments.
 
 ## License
 
