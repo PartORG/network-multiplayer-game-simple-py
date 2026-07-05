@@ -14,17 +14,47 @@ An engaging multiplayer network game developed in Python, designed for simplicit
 - **Modular Design**: Easily extendable codebase with a clean MVC architecture.
 - **Real-time Communication**: Swift data exchange with low latency.
 - **Simple Setup**: Streamlined installation and configuration process.
-- **Comprehensive Testing**: Full suite of unit tests to ensure reliability.
-- **Extensive Documentation**: Complete guides and documentation for developers.
 
-## Tech Stack
+## How It Works
+
+The game consists of a server and multiple clients. The server handles incoming connections, manages player states, and broadcasts updates to all connected clients in real-time. Clients send their actions (e.g., move) to the server, which then processes these actions and sends updated game state back to all clients.
+
+## Technology Stack
 
 | Technology | Purpose                                  |
 |------------|------------------------------------------|
 | Python     | Core programming language                |
 | WebSockets | Real-time communication between clients  |
 | JSON       | Data interchange format                  |
-| Pytest     | Testing framework for unit tests         |
+
+## Requirements
+
+- **Python 3.8+**: Ensure you have the latest version of Python installed.
+- **pip**: Python package installer should be available.
+
+## Installation
+
+Clone the repository and navigate into it:
+
+```bash
+git clone https://github.com/PartORG/network-multiplayer-game-simple-py.git
+cd network-multiplayer-game-simple-py
+```
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Configuration
+
+Ensure you set up your environment variables as required:
+
+```bash
+export GAME_SERVER_HOST='localhost'
+export GAME_SERVER_PORT='8000'
+```
 
 ## Quick Start
 
